@@ -4,6 +4,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/llucasgs"><img src="https://img.shields.io/badge/%F0%9F%87%A7%F0%9F%87%B7%20Portugu%C3%AAs-009C3B?style=flat-square" alt="Português" /></a>
+  <a href="https://github.com/llucasgs/llucasgs/blob/main/README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8%20English-6B7280?style=flat-square" alt="English" /></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/lucasgarciaesilva">
     <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
