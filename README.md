@@ -108,7 +108,8 @@ Auth0 (OAuth2/OIDC) · JWT · CORS · Rate limiting · Refit · SendGrid · Open
 ## 🎓 Formação
 
 - 🎓 **Universidade Estácio**: Bacharelado em Engenharia de Software (em andamento)
-- 🚀 **Rocketseat**: Formação Full Stack
+- 🚀 **Rocketseat**: certificações Programador Full Stack, IA Generativa e Engenharia de Prompt
+- 💜 **balta**: certificação Fundamentos do C#
 - 🌍 **Inglês**: intermediário (em estudo)
 
 <br/>
