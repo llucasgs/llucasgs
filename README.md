@@ -20,14 +20,14 @@
 
 ## 👋 Sobre mim
 
-Sou **Desenvolvedor Full Stack** com foco em **C# e .NET** (ASP.NET Core, Entity Framework Core, SQL Server, Blazor) e em **React com TypeScript**.
+Sou **Desenvolvedor Full Stack** com foco em **C# e .NET** (ASP.NET Core, Entity Framework Core, SQL Server, Blazor) e em **React com TypeScript**. Atuo tanto no back-end quanto no front-end.
 
 - 💼 Fui **Analista de Sistemas na Develop4Us**, construindo e mantendo o sistema corporativo interno da **Adimax**, referência nacional em pet food.
 - 🌐 Como autônomo, desenvolvo **sites, landing pages e sistemas** para empresas de vários segmentos, com SEO técnico, performance, acessibilidade e tradução em até 15 idiomas.
 - 🎓 Fui **instrutor de programação** na FIAP (turmas da Avanade), na Hcode e nos projetos sociais SP Click e RJ Click.
 - 🤖 Uso **agentes de IA** no dia a dia do desenvolvimento, com instruções e revisão de código para manter o padrão do projeto.
 
-📍 Tatuí/SP, Brasil · 🏠 Disponível para vagas **remotas**
+📍 Tatuí/SP, Brasil · 🏠 Disponível para vagas **remotas** de Full Stack, Back-end (.NET) ou Front-end (React)
 
 <br/>
 
@@ -40,10 +40,6 @@ Sistema em **.NET 10**: API ASP.NET Core, Blazor WebAssembly com Radzen, Entity 
 ### 📦 [Inventory — controle de estoque](https://github.com/llucasgs/dotnet-sample-inventory)
 
 Sistema em **.NET 10** e **Blazor**: produtos e movimentações com validação de saldo, job diário no **Hangfire** para estoque baixo, autenticação com **Auth0**, cache híbrido, logs com **Serilog**, rate limiting e **15 idiomas**.
-
-### 🚚 [API de entrega de encomendas](https://github.com/llucasgs/api-parcel-delivery)
-
-API REST com **Node.js**, **TypeScript**, Express, Prisma ORM, JWT, Zod, Bcrypt e testes com Jest.
 
 ### 🌐 Sites para clientes
 
